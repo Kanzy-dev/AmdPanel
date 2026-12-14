@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🔴 AmdPanel
+# 🔴 AmdPanel - temporarily outdated
 
 **Lightweight, Native Control Panel for AMD GPUs — Inspired by Classic NVIDIA Control Panel**
 
